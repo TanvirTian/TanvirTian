@@ -24,14 +24,14 @@ Go · Python · Docker · PostgreSQL · Redis · Linux
 
 | Project | Repo stars | Merged PRs | Focus |
 |---|:-:|:-:|---|
-| [**ORAS**](https://github.com/oras-project/oras) | **2.5k** | **31** | OCI, security, concurrency, filesystem safety, CLI, CI |
-| [**ORAS-Go**](https://github.com/oras-project/oras-go) | **301** | **7** | API correctness, compatibility, credentials |
-| [**Docker CLI**](https://github.com/docker/cli) | **6.1k** | **1** | Build system, error handling |
+| [**ORAS**](https://github.com/oras-project/oras) | **2.5k** | **32** | OCI, security, concurrency, filesystem safety, CLI, CI |
+| [**ORAS-Go**](https://github.com/oras-project/oras-go) | **303** | **7** | API correctness, compatibility, credentials |
+| [**Docker CLI**](https://github.com/docker/cli) | **6.2k** | **1** | Build system, error handling |
 | [**Vinix**](https://github.com/vlang/vinix) | **2.7k** | **2** | AArch64, QEMU, Linux |
-| [**go-criu**](https://github.com/checkpoint-restore/go-criu) | **257** | **1** | Documentation, code quality |
+| [**go-criu**](https://github.com/checkpoint-restore/go-criu) | **258** | **1** | Documentation, code quality |
 | [**Moby**](https://github.com/moby/moby) | **72.3k** | **1** | Documentation |
 | [**pip**](https://github.com/pypa/pip) | **10.3k** | **1** | CLI correctness, argument validation, testing |
-| [**gVisor**](https://github.com/google/gvisor) | **20.1k** | **1** | Documentation |
+| [**gVisor**](https://github.com/google/gvisor) | **20.2k** | **1** | Documentation |
 
 ---
 
