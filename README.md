@@ -31,7 +31,7 @@ Go · Python · Docker · PostgreSQL · Redis · Linux
 | [**go-criu**](https://github.com/checkpoint-restore/go-criu) | **258** | **1** | Documentation, code quality |
 | [**Moby**](https://github.com/moby/moby) | **72.3k** | **1** | Documentation |
 | [**pip**](https://github.com/pypa/pip) | **10.3k** | **1** | CLI correctness, argument validation, testing |
-| [**gVisor**](https://github.com/google/gvisor) | **20.2k** | **1** | Documentation |
+| [**gVisor**](https://github.com/google/gvisor) | **20.2k** | **2** |networking, port forwarding, testing |
 
 ---
 
@@ -92,6 +92,21 @@ A failed multi-platform `oras pull` could leave partially written files behind a
 ---
 
 ## CLI Correctness & Developer Experience
+
+
+<details>
+<summary><b>gVisor <a href="https://github.com/gvisor/gvisor/pull/18029">#18029</a></b> · Reject zero port in stream port forwarding</summary>
+
+<br>
+
+Stream-mode port forwarding accepted port `0`, unlike local mode, which already rejected it. This allowed an invalid port to reach the sandbox and fail later with a misleading connection error.
+
+**Fix:** Updated stream-mode port validation to reject port `0`, keeping its behavior consistent with local mode.
+
+**Tests:** Added regression coverage to `TestPortForwardStreamMode`, reusing the existing nginx container. Verified in both sandbox and host network modes using `make portforward-tests RUNTIME=runsc`.
+
+</details>
+
 
 <details>
 <summary><b>Docker CLI <a href="https://github.com/docker/cli/pull/7373">#7373</a></b> · Handle remote build context download failures</summary>
