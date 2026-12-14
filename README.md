@@ -24,7 +24,7 @@ Go · Python · Docker · PostgreSQL · Redis · Linux
 
 | Project | Repo stars | Merged PRs | Focus |
 |---|:-:|:-:|---|
-| [**ORAS**](https://github.com/oras-project/oras) | **2.5k** | **32** | OCI, security, concurrency, filesystem safety, CLI, CI |
+| [**ORAS**](https://github.com/oras-project/oras) | **2.5k** | **36** | OCI, security, concurrency, filesystem safety, CLI, CI |
 | [**ORAS-Go**](https://github.com/oras-project/oras-go) | **303** | **7** | API correctness, compatibility, credentials |
 | [**Docker CLI**](https://github.com/docker/cli) | **6.2k** | **1** | Build system, error handling |
 | [**gVisor**](https://github.com/google/gvisor) | **20.2k** | **2** |networking, port forwarding, testing |
@@ -168,19 +168,6 @@ Invalid bare tags could be accepted when pushing artifacts to OCI layouts.
 **Fix:** Require digest references for both commands and return clear errors when tags are supplied.
 
 **Tests:** Added unit and end-to-end regression tests.
-
-</details>
-
-<details>
-<summary><b>ORAS <a href="PR_LINK">#PR_NUMBER</a></b> · Avoid creating OCI layouts during deletion</summary>
-
-<br>
-
-Deleting a blob or manifest from a missing or invalid OCI layout could unexpectedly create the layout.
-
-**Fix:** Validate the existing OCI layout before deletion without creating or modifying files when the layout is missing or invalid.
-
-**Tests:** Added coverage for missing remote CA files, invalid layouts, and successful blob and manifest deletion.
 
 </details>
 
