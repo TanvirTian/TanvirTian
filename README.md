@@ -12,7 +12,7 @@ CNCF Maintainer [@ORAS](https://github.com/oras-project/oras)
 
 Go · Python · Docker · PostgreSQL · Redis · Linux
 
-<img src="koi/koi.gif" width="256" alt="GitHub contribution koi">
+<img src="koi/koi.gif?v=2" width="256" alt="GitHub contribution koi">
 
 </div>
 
